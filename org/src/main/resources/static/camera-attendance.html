@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Face Attendance - Camera</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1> Face Attendance (Camera)</h1>
+
+<input type="number" id="userId" placeholder="User ID">
+<input type="number" id="numImages" placeholder="No. of Images">
+
+<br><br>
+
+<button onclick="capture()">Capture Training Images</button>
+<button onclick="train()">Train Model</button>
+<button onclick="markAttendance()">Mark Attendance (Camera)</button>
+
+<hr>
+
+<pre id="result"></pre>
+
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,123 @@
+/* ====== Body & Fonts ====== */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #141e30, #243b55);
+    color: white;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+/* ====== Headings ====== */
+.title {
+    margin-top: 40px;
+    color: #00ffd5;
+    text-shadow: 0 0 5px #000000;
+}
+
+/* ====== Cards ====== */
+.card {
+    background: #1f2a40;
+    padding: 20px;
+    margin: 20px auto;
+    width: 300px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+/* ====== Inputs & Buttons ====== */
+input, button {
+    width: 90%;
+    margin: 8px 0;
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    font-size: 14px;
+}
+
+button {
+    background: #00ffd5;
+    color: #1f2a40;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background: #ffffff;
+    color: #1f2a40;
+    box-shadow: 0 0 10px #00ffd5;
+}
+
+/* ====== Navigation Bar ====== */
+nav {
+    background-color: #1f2a40; /* dark card-like background */
+    padding: 10px 20px;
+    border-radius: 8px;
+    display: inline-block;
+    margin: 20px auto;
+    text-align: center;
+}
+
+nav a {
+    color: #00ffd5; /* bright turquoise text */
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 15px;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    color: #ffffff;
+    background-color: #00ffd5;
+    padding: 5px 10px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px #00ffd5;
+    text-shadow: 0 0 5px #000000;
+}
+
+/* ====== Image Preview / Face Capture (optional) ====== */
+/*img.preview {
+    width: 200px;
+    height: auto;
+    border-radius: 8px;
+    margin-top: 10px;
+    border: 2px solid #00ffd5;
+}*/
+
+/* ====== Success / Error Messages ====== */
+.message {
+    padding: 10px;
+    margin: 10px auto;
+    width: 80%;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.message.success {
+    background-color: #00ffd5;
+    color: #1f2a40;
+}
+
+.message.error {
+    background-color: #ff4c4c;
+    color: white;
+}
+
+/* ====== Footer / Home Redirect Button ====== */
+.home-btn {
+    margin-top: 20px;
+    background-color: #00ffd5;
+    color: #1f2a40;
+    font-weight: bold;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.home-btn:hover {
+    background-color: #ffffff;
+    box-shadow: 0 0 10px #00ffd5;
+}

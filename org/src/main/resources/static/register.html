@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Register Face</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<h1>Face Registration</h1>
+
+<div class="card">
+    <input type="number" id="userId" placeholder="User ID">
+    <input type="number" id="numImages" placeholder="Number of Photos">
+    <button onclick="capture()">📷 Start Capture</button>
+
+    <div id="step2" style="display:none;">
+        <button onclick="train()">🧠 Train Model</button>
+    </div>
+
+    <div id="step3" style="display:none;">
+        <button onclick="mark()">✅ Mark Attendance</button>
+    </div>
+
+    <div id="home" style="display:none;">
+        <button onclick="goHome()">🏠 Home</button>
+    </div>
+
+    <pre id="result"></pre>
+</div>
+
+<script src="js/register.js"></script>
+</body>
+</html>
